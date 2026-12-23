@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Persephone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Persephone</h1>
+    <p>Dein persönliches Pflanzenorakel</p>
+    <i>an app by Dominik E.</i>
+  </header>
+
+  <main>
+    <section>
+      <div class="buttons">
+        <input type="file" id="camera-input" accept="image/jpeg, image/png" capture="environment">
+        <label for="camera-input">Foto aufnehmen</label>
+        <input type="file" id="upload-input" accept="image/jpeg, image/png">
+        <label for="upload-input">Foto hochladen</label>
+      </div>
+      <img id="preview" alt="Dein ausgewähltes Foto" hidden>
+      <button id="identify-button" type="button" disabled>Pflanze bestimmen</button>
+      <p id="message" role="status"></p>
+    </section>
+
+    <section id="results" hidden>
+      <h2>Mögliche Treffer</h2>
+      <p>Tippe auf einen Treffer, um den Steckbrief zu sehen.</p>
+      <ol id="result-list"></ol>
+    </section>
+
+    <section id="care" hidden>
+      <h2 id="care-name"></h2>
+      <dl>
+        <dt>Licht</dt>
+        <dd id="care-light"></dd>
+        <dt>Gießen</dt>
+        <dd id="care-water"></dd>
+        <dt>Standort</dt>
+        <dd id="care-location"></dd>
+        <dt>Haustiere</dt>
+        <dd id="care-pets"></dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <p>Pflanzenerkennung: <a href="https://plantnet.org">Pl@ntNet</a></p>
+  </footer>
+</body>
+</html>
